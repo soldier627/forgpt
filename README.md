@@ -1,0 +1,2 @@
+# forgpt
+code for gpt
